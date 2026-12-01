@@ -16,7 +16,7 @@ db = LocalProxy(get_db)
 
 
 def test_connection():
-    return dumps(db.collection_names())
+    return dumps(db.list_collection_names())
 
 
 def collection_stats(collection_nombre):
